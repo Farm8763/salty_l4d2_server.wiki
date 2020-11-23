@@ -1,3 +1,6 @@
+## Command to destroy a Digital Ocean droplet
+`salt-cloud -d -m /etc/salt/cloud.maps.d/dev-environment.map -l debug`
+
 ## Salted admin commands
 ### Note: Ran on the salt master, restart of server process required
 #### Change max players
