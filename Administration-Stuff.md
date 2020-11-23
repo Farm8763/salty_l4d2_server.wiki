@@ -12,8 +12,9 @@
 >
 > quit
 
-##Server commands
-### Type in the console where you ran the command `/home/steam/L4D2/srcds_run -console -game left4dead2`
+## Server commands
+### Type in the console where you ran the command 
+`/home/steam/L4D2/srcds_run -console -game left4dead2`
 * `meta list`   //list loaded mods
 * `status`
 * `maps *`  //list maps
