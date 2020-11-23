@@ -1,3 +1,15 @@
+## Salted admin commands
+### Note: Ran on the salt master, restart of server process required
+#### Change max players
+`salt '*' state.apply l4d2-mods.raise_max_players pillar='{"max_player_count": "<number of players>"}'`
+
+Eg: `salt '*' state.apply l4d2-mods.raise_max_players pillar='{"max_player_count": "7"}'`
+
+#### Change server game mode
+`salt '*' state.apply l4d2-server.server-setup pillar='{"server_mode":"<coop|versus>", "steamgroup": "<steamgroup #>"}'`
+
+Eg: `salt '*' state.apply l4d2-server.server-setup pillar='{"server_mode":"coop"}'`
+
 ## Updating/patching app
 ### As steam user
 > cd ~/Steam
