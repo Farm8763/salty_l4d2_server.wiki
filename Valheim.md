@@ -1,2 +1,3 @@
 ## Copy save game to salt master
-`scp steam@<IP address>:/home/steam/.config/unity3d/IronGate/Valheim/worlds/* .`
+From the salt master
+`scp steam@<valheim_server_IP>:/home/steam/.config/unity3d/IronGate/Valheim/worlds/* .`
