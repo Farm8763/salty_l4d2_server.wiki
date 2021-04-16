@@ -5,4 +5,4 @@
 `salt-cloud -P -m /etc/salt/cloud.maps.d/dev-environment.map -l debug`
 
 ## Configure server
-`salt 'dev-monitor' state.highstate`
+`salt 'dev-monitor' state.highstate pillar='{"bootstrap_pass": "<password>"}'`
