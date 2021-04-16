@@ -3,7 +3,7 @@ From the salt master
 `scp steam@<valheim_server_IP>:/home/steam/.config/unity3d/IronGate/Valheim/worlds/* .`
 
 ## Update server
-### Note: Updating overwrites `start_server.sh` file, so make a backup
+#### Note: Updating overwrites `start_server.sh` file, so make a backup
 `/home/steam/Steam/steamcmd.sh +login anonymous +force_install_dir /home/steam/valheim +app_update 896660 validate +quit`
 
 ## Start server
