@@ -1,6 +1,3 @@
-## Command to destroy a Digital Ocean droplet
-`salt-cloud -d -m /etc/salt/cloud.maps.d/dev-environment.map -l debug`
-
 ## Salted admin commands
 ### Note: Ran on the salt master, restart of server process required
 #### Change max players
@@ -15,17 +12,7 @@ Eg: `salt '*' state.apply l4d2-server.server-setup pillar='{"server_mode":"coop"
 
 ## Updating/patching app
 ### As steam user
-> cd ~/Steam
->
-> ./steamcmd.sh
->
-> login anonymous
->
-> force_install_dir /home/steam/L4D2
->
-> app_update 222860 validate
->
-> quit
+`/home/steam/Steam/steamcmd.sh +login anonymous +force_install_dir /home/steam/L4D2 +app_update 222860 validate +quit`
 
 ## Server commands
 ### Type in the console where you ran the command 
