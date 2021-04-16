@@ -7,7 +7,10 @@ From the salt master
 `/home/steam/Steam/steamcmd.sh +login anonymous +force_install_dir /home/steam/valheim +app_update 896660 validate +quit`
 
 ## Start server
-/home/steam/valheim/start_server.sh
+```
+cd /home/steam/valheim
+./start_server.sh
+```
 
 ## Sample start_server.sh
 ```
