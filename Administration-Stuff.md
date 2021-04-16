@@ -6,7 +6,7 @@
 #### Change max players
 `salt '*' state.apply l4d2-mods.raise_max_players pillar='{"max_player_count": "<number of players>", "steamgroup": "<steamgroup #>"}'`
 
-Eg: `salt '*' state.apply l4d2-mods.raise_max_players pillar='{"max_player_count": "7"}'`
+Eg: `salt '*' state.apply l4d2-mods.raise_max_players pillar='{"max_player_count": "7", "steamgroup": "123456789"}'`
 
 #### Change server game mode
 `salt '*' state.apply l4d2-server.server-setup pillar='{"server_mode":"<coop|versus>", "steamgroup": "<steamgroup #>"}'`
